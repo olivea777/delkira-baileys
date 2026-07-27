@@ -130,7 +130,7 @@ If you are documenting or integrating this project, treat `lib/index.js` and `li
 ### From NPM
 
 ```bash
-npm install delkira-baileys
+npm install github:olivea777/delkira-baileys
 ```
 
 Recommended companion packages for examples in this README:
@@ -146,7 +146,7 @@ Add to `package.json`:
 ```json
 {
   "dependencies": {
-    "delkira": "npm:delkira-baileys@latest"
+    "delkira": "github:olivea777/delkira-baileys"
   }
 }
 ```
@@ -181,7 +181,7 @@ Ensure `package.json` has `"type": "module"`:
   "name": "my-bot",
   "type": "module",
   "dependencies": {
-    "delkira": "npm:delkira-baileys@latest"
+    "delkira": "github:olivea777/delkira-baileys"
   }
 }
 ```
@@ -192,7 +192,7 @@ Ensure `package.json` has `"type": "module"`:
 ### 2. Install Dependencies
 
 ```bash
-npm install delkira-baileys pino qrcode-terminal
+npm install github:olivea777/delkira-baileys pino qrcode-terminal
 ```
 
 ### 3. Create `index.js`
